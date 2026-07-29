@@ -1,0 +1,34 @@
+=========================================================
+Inventory Management Dashboard
+=========================================================
+
+Visual Type                     Purpose
+---------------------------------------------------------------------------
+Card Visuals                 => Total Sales
+Card Visuals                 => Total Purchase
+Card Visuals                 => Expected Profit
+Card Visuals                 => Inventory Value
+Card Visuals                 => Total Customers
+Card Visuals                 => Total Vendors
+
+Line Chart                   => Monthly Sales Trend
+
+Column Chart                 => Category-wise Sales
+
+Horizontal Bar Chart         => Top 10 Products by Quantity Sold
+
+Horizontal Bar Chart         => Top 10 Customers by Total Sales
+
+Horizontal Bar Chart         => Vendor Purchase Summary
+
+Donut Chart                  => Payment Status Distribution
+
+Table                         => Low Stock Items
+                                (Current Stock, Buying Price,
+                                 Selling Price)
+
+Slicers                      => Category
+Slicers                      => Brand
+Slicers                      => Vendor
+Slicers                      => Customer
+Slicers                      => Invoice Date

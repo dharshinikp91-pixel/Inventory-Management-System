@@ -1,0 +1,49 @@
+=========================================================
+DAX Measures
+=========================================================
+
+Total Sales =
+SUM(sales_invoices[total_amount])
+
+---------------------------------------------------------
+
+Total Purchase =
+SUM(purchase_bills[total_amount])
+
+---------------------------------------------------------
+
+Inventory Value =
+SUMX(
+    inventory,
+    inventory[current_stock] * RELATED(items[buying_price])
+)
+
+---------------------------------------------------------
+
+Expected Profit =
+SUMX(
+    inventory,
+    inventory[current_stock] *
+    (RELATED(items[selling_price]) -
+     RELATED(items[buying_price]))
+)
+
+---------------------------------------------------------
+
+Total Customers =
+DISTINCTCOUNT(customers[customer_id])
+
+---------------------------------------------------------
+
+Total Vendors =
+DISTINCTCOUNT(vendors[vendor_id])
+
+---------------------------------------------------------
+
+Total Quantity Sold =
+SUM(sales_invoice_items[quantity])
+
+---------------------------------------------------------
+
+Total Quantity Purchased =
+SUM(purchase_order_items[quantity])

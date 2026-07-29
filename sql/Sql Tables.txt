@@ -1,0 +1,33 @@
+Inventory Management Database
+│
+├── Categories
+├── Brands
+├── Vendors
+├── Customers
+├── Items
+├── Inventory
+├── PurchaseOrders
+├── PurchaseOrderItems
+├── PurchaseBills
+├── PurchaseBillItems
+├── SalesOrders
+├── SalesOrderItems
+├── SalesInvoices
+└── SalesInvoiceItems
+
+| Table              | Purpose                                                                        |
+| ------------------ | ------------------------------------------------------------------------------ |
+| Categories         | Stores product categories such as Hand Tools, Safety Equipment, Bearings, etc. |
+| Brands             | Stores brand information like Bosch, SKF, Makita, Taparia, etc.                |
+| Vendors            | Contains supplier details from whom products are purchased.                    |
+| Customers          | Stores customer information for sales transactions.                            |
+| Items              | Master table containing all product details.                                   |
+| Inventory          | Tracks stock quantity, reorder level, buying price, and selling price.         |
+| PurchaseOrders     | Stores purchase order headers.                                                 |
+| PurchaseOrderItems | Stores individual items within each purchase order.                            |
+| PurchaseBills      | Records supplier invoices for completed purchases.                             |
+| PurchaseBillsItems | Stores item-level purchases and pricing details for each bills.                             |
+| SalesOrders        | Stores customer order headers.                                                 |
+| SalesOrderItems    | Stores individual items within each sales order.                               |
+| SalesInvoices      | Records finalized customer invoices.                                           |
+| SalesInvoiceItems  | Stores item-level sales and pricing details for each invoice.                  |

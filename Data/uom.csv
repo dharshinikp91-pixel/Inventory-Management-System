@@ -1,0 +1,11 @@
+uom_id,uom_name,description,created_at
+UOM001,Nos,"Number of individual pieces","2026-07-27 18:52:50"
+UOM002,Box,"Box containing multiple items","2026-07-27 18:52:50"
+UOM003,Kg,Kilogram,"2026-07-27 18:52:50"
+UOM004,Gram,Gram,"2026-07-27 18:52:50"
+UOM005,Meter,"Meter length","2026-07-27 18:52:50"
+UOM006,Litre,"Liquid measurement","2026-07-27 18:52:50"
+UOM007,Set,"Set of multiple components","2026-07-27 18:52:50"
+UOM008,Pair,"Two matching items","2026-07-27 18:52:50"
+UOM009,Roll,"Rolled material","2026-07-27 18:52:50"
+UOM010,Packet,"Packaged items","2026-07-27 18:52:50"

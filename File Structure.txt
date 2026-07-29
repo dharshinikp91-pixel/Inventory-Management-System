@@ -1,0 +1,62 @@
+Inventory Management System
+│
+├── Database
+│   ├── 01_Create_Database.sql
+│   ├── 02_Create_Tables.sql
+│   ├── 03_insert_master_data.sql
+│   └── Database_ER_Diagram.png
+│
+├── SQL
+│   └── Inventory_Analysis.sql
+│   └── SQL Tables.txt
+│
+├── Data
+│   ├── brands.csv
+│   ├── categories.csv
+│   ├── customers.csv
+│   ├── inventory.csv
+│   ├── items.csv
+│   ├── purchase_bills.csv
+│   ├── purchase_bills_items.csv
+│   ├── purchase_order_items.csv
+│   ├── purchase_orders.csv
+│   ├── sales_invoice_items.csv
+│   ├── sales_invoices.csv
+│   ├── sales_order_items.csv
+│   ├── sales_orders.csv
+│   ├── uom.csv
+│   └── vendors.csv
+│
+├── Python
+│   ├── generate_project_data.py
+│   └── inventory_eda.py
+│
+├── Output
+│   ├── category_inventory_value.csv
+│   └── monthly_sales.csv
+│   └── top_customers.csv
+│   └── top_inventory_report.csv
+│   └── top_products.csv
+│   └── vendor_purchase_summary.csv
+│
+├── Power BI
+│   ├── Inventory_Management_Dashboard.pbix
+│   └── Dashboard_Screenshot.png
+│   └── Power Bi Dashboard.txt
+│   └── Dax_Measures.txt
+│
+├── Documentation
+│   ├── Project_Documentation.md
+│   └── Project_Report.docx
+│
+├── Images
+│   ├── Dashboard.png
+│   ├── ER_Diagram.png
+│   ├── Project_Architecture.png
+│   └── Database_Model.png
+│
+├── README.md
+│
+├── FileStructure.txt
+│
+├── requirements.txt
